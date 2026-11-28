@@ -1,3 +1,14 @@
+/*
+Problem: Implement Quick Sort using partition method (Lomuto or Hoare).
+
+Input:
+- First line: integer n
+- Second line: n space-separated integers
+
+Output:
+- Print the sorted array.
+*/
+
 #include <stdio.h>
 
 void swap(int *a, int *b) {
