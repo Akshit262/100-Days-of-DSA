@@ -1,3 +1,15 @@
+/*
+Problem: Sort an array using insertion sort.
+Stable sort. Good for nearly sorted arrays.
+
+Input:
+- First line: integer n
+- Second line: n space-separated integers
+
+Output:
+- Print the sorted array.
+*/
+
 #include <stdio.h>
 
 int main() {
