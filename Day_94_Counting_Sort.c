@@ -1,3 +1,23 @@
+/*
+Problem: Sort array of non-negative integers using counting sort.
+Find max, build freq array, compute prefix sums, build output.
+
+Input:
+- First line: integer n
+- Second line: n space-separated non-negative integers
+
+Output:
+- Print the sorted array.
+
+Example:
+Input:
+7
+4 2 2 8 3 3 1
+
+Output:
+1 2 2 3 3 4 8
+*/
+
 #include <stdio.h>
 #include <stdlib.h>
 
