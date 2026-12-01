@@ -1,3 +1,23 @@
+/*
+Problem: Given n real numbers in [0,1), sort using bucket sort algorithm.
+Distribute into buckets, sort each, concatenate.
+
+Input:
+- First line: integer n
+- Second line: n real numbers in the range [0,1)
+
+Output:
+- Print the sorted array.
+
+Example:
+Input:
+5
+0.42 0.32 0.23 0.52 0.25
+
+Output:
+0.23 0.25 0.32 0.42 0.52
+*/
+
 #include <stdio.h>
 #include <stdlib.h>
 
