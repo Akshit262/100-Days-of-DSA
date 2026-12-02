@@ -1,3 +1,15 @@
+/*
+Problem: Count number of inversions using modified merge sort.
+Inversion if i < j and a[i] > a[j].
+
+Input:
+- First line: integer n
+- Second line: n space-separated integers
+
+Output:
+- Print the number of inversions.
+*/
+
 #include <stdio.h>
 #include <stdlib.h>
 
