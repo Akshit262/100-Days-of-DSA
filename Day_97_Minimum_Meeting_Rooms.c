@@ -1,3 +1,15 @@
+/*
+Problem: Given meeting intervals, find minimum number of rooms required.
+Sort by start time and use min-heap on end times.
+
+Input:
+- First line: integer n
+- Next n lines: start time and end time of each meeting
+
+Output:
+- Print the minimum number of rooms required.
+*/
+
 #include <stdio.h>
 #include <stdlib.h>
 
