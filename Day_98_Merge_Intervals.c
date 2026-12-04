@@ -1,3 +1,15 @@
+/*
+Problem: Given intervals, merge all overlapping ones.
+Sort first, then compare with previous.
+
+Input:
+- First line: integer n
+- Next n lines: start and end of each interval
+
+Output:
+- Print the merged non-overlapping intervals.
+*/
+
 #include <stdio.h>
 #include <stdlib.h>
 
