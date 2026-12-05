@@ -1,3 +1,17 @@
+/*
+Problem: Given a target distance and cars' positions & speeds, compute the number
+of car fleets reaching the destination.
+Sort cars by position in descending order and calculate time to reach target.
+
+Input:
+- First line: target and n
+- Second line: n space-separated positions
+- Third line: n space-separated speeds
+
+Output:
+- Print the number of car fleets.
+*/
+
 #include <stdio.h>
 #include <stdlib.h>
 
